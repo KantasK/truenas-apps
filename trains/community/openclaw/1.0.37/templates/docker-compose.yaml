@@ -63,7 +63,7 @@
 {% do c1.set_command([
   "node", "openclaw.mjs",
   "gateway", "--allow-unconfigured",
-  "--bind", "lan",
+  "--bind", "all",
   "--port", values.network.gateway_port.port_number,
 ]) %}
 
